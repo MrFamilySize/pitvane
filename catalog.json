@@ -3,18 +3,28 @@
     {
       "id": "pitvane-agent",
       "name": "Pitvane Agent",
-      "version": "1.30.0",
+      "version": "1.30.1",
       "description": "Your AI that builds, remembers and keeps you on track.",
       "icon": "pitvane-agent-icon.svg",
-      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.30.0.zip",
-      "sha256": "f8019da137fc8aae4eeecbbe239369f79f0da4cc52f4922e3da4d2a2bc779c80",
-      "sig": "droZwtpPfCHMRmszTukzDNT78DQsLsTZdN1Beuwa+Hk33a0VZZ5KVV5NPnMg+kPfdsVAZk0BH0zJN10I5JDxDA==",
-      "size": 7750718,
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.30.1.zip",
+      "sha256": "bd37daa73a5b4062b09298bd179c2441d023ca5225ca5b11767cd27c3608164e",
+      "sig": "SavnThZAtkWd0gFqlEf9PmZK2nryikqdMRoI4W6r/AbQdmy+gxkq4euxIGiBrOAS6HqDlH3X54wJOm06eJYTBw==",
+      "size": 7752454,
       "tagline": "Your AI that builds, remembers and keeps you on track.",
       "accent": "#a3e635",
       "background": "#0b120c",
       "mark": "pitvane-agent-mark.svg",
       "changelog": [
+        {
+          "version": "1.30.1",
+          "date": "2026-12-25",
+          "title": "The tray icon stays put",
+          "notes": [
+            "Fixed: the tray icon was gone for good after Windows Explorer restarted, so a window closed to the tray was hard to get back",
+            "Fixed: opening Pitvane Agent again while it was closed to the tray didn't show its window",
+            "A maximised window now comes back from the tray still maximised"
+          ]
+        },
         {
           "version": "1.30.0",
           "date": "2026-12-25",
@@ -221,14 +231,6 @@
           "title": "Chat on the phone camera tab",
           "notes": [
             "The phone's Camera tab now shows the chat under the picture, so you can read what Pitvane sees and type without leaving the camera."
-          ]
-        },
-        {
-          "version": "1.28.44",
-          "date": "2026-12-17",
-          "title": "Phone QR code no longer points at a dead address",
-          "notes": [
-            "Cloudflare is handing out From anywhere addresses it never publishes (Safari: server can't be found). Pitvane now checks the address is really live before the QR code uses it; until then the QR code gives the Wi-Fi address, and it keeps trying for a working one."
           ]
         }
       ]
