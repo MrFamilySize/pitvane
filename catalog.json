@@ -237,13 +237,21 @@
   "launcher": {
     "id": "pitvane-launcher",
     "name": "Pitvane",
-    "version": "1.7.0",
+    "version": "1.7.1",
     "description": "",
-    "package": "https://github.com/MrFamilySize/pitvane/releases/download/v1.7.0/PitvaneSetup.exe",
-    "sha256": "f75cc734cd35ae81b71f3a546ece001aba9f52ac1041325050241007ac3a36af",
-    "sig": "Cfpx+Ix7sAPrIvVT1xBbxB1hsfoE4tY15+Tx4qFVNdb3q2xI2E+UOIALXtSx8kOKh0pfrQkp3yKeiFbt1g12Cg==",
-    "size": 9784832,
+    "package": "https://github.com/MrFamilySize/pitvane/releases/download/v1.7.1/PitvaneSetup.exe",
+    "sha256": "6b1e775e77d32ce5d5d29293f906070c5acc998b1389334a0b12708b563d67a8",
+    "sig": "oLbiv744T9qIvVC/d0/adxEZrd8rT1F3D21a23wa8YcwZWpOyYXqZMNp+yA/brE/oWdkT2X02ZwXBzSh6BXaBg==",
+    "size": 9785344,
     "changelog": [
+      {
+        "version": "1.7.1",
+        "date": "2026-12-25",
+        "title": "Show brings the app back",
+        "notes": [
+          "Fixed: Show said an app was open but nothing appeared when its window had been closed to the tray"
+        ]
+      },
       {
         "version": "1.7.0",
         "date": "2026-12-25",
