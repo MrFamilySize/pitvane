@@ -3,18 +3,30 @@
     {
       "id": "pitvane-agent",
       "name": "Pitvane Agent",
-      "version": "1.30.1",
+      "version": "1.30.2",
       "description": "Your AI that builds, remembers and keeps you on track.",
       "icon": "pitvane-agent-icon.svg",
-      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.30.1.zip",
-      "sha256": "bd37daa73a5b4062b09298bd179c2441d023ca5225ca5b11767cd27c3608164e",
-      "sig": "SavnThZAtkWd0gFqlEf9PmZK2nryikqdMRoI4W6r/AbQdmy+gxkq4euxIGiBrOAS6HqDlH3X54wJOm06eJYTBw==",
-      "size": 7752454,
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.30.2.zip",
+      "sha256": "8644a570160850dffff0ce701e18b998f7a9be0a226c2004480ac4d1bd9989ea",
+      "sig": "pdC7HmiDwc7h/Hh+GBgHOM6q9zqqDObak+HNrADxlBINAmXwK0aAasy6PW8cxHcMwGodRrX1Yj8HrMZ9epbCAw==",
+      "size": 7754202,
       "tagline": "Your AI that builds, remembers and keeps you on track.",
       "accent": "#a3e635",
       "background": "#0b120c",
       "mark": "pitvane-agent-mark.svg",
       "changelog": [
+        {
+          "version": "1.30.2",
+          "date": "2026-12-25",
+          "title": "Screenshots send, and nothing you write is lost",
+          "notes": [
+            "Fixed: a message with several screenshots failed with \"Couldn't reach Pitvane: Failed to fetch\"",
+            "What you haven't sent yet, pictures and queued messages included, is still there after a restart",
+            "A message that fails to send goes back in the message box",
+            "Fixed: a queued message going out cleared what you were typing",
+            "Fixed: a \"voiceName\" error that could show up while Pitvane was opening"
+          ]
+        },
         {
           "version": "1.30.1",
           "date": "2026-12-25",
@@ -223,14 +235,6 @@
           "title": "Chat on the phone screen tab",
           "notes": [
             "The phone's Screen tab also shows the chat under the stream, so you can watch your PC and talk to Pitvane at the same time."
-          ]
-        },
-        {
-          "version": "1.28.45",
-          "date": "2026-12-17",
-          "title": "Chat on the phone camera tab",
-          "notes": [
-            "The phone's Camera tab now shows the chat under the picture, so you can read what Pitvane sees and type without leaving the camera."
           ]
         }
       ]
