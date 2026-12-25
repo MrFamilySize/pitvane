@@ -1,0 +1,301 @@
+{
+  "apps": [
+    {
+      "id": "pitvane-agent",
+      "name": "Pitvane Agent",
+      "version": "1.30.0",
+      "description": "Your AI that builds, remembers and keeps you on track.",
+      "icon": "pitvane-agent-icon.svg",
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.30.0.zip",
+      "sha256": "f8019da137fc8aae4eeecbbe239369f79f0da4cc52f4922e3da4d2a2bc779c80",
+      "sig": "droZwtpPfCHMRmszTukzDNT78DQsLsTZdN1Beuwa+Hk33a0VZZ5KVV5NPnMg+kPfdsVAZk0BH0zJN10I5JDxDA==",
+      "size": 7750718,
+      "tagline": "Your AI that builds, remembers and keeps you on track.",
+      "accent": "#a3e635",
+      "background": "#0b120c",
+      "mark": "pitvane-agent-mark.svg",
+      "changelog": [
+        {
+          "version": "1.30.0",
+          "date": "2026-12-25",
+          "title": "A new look",
+          "notes": [
+            "New logo and colours: lime on near-black green, with clearer headings",
+            "The new look is the Pitvane theme in Settings. Forge, Midnight, Ember, Obsidian and Light are still there",
+            "The phone page and the browser helper have the new logo and colours too",
+            "Fixed: Claude could make the same edit twice in a row, and the second one showed up as failed",
+            "Fixed: in the Light theme, task names, chat names, memories and the console were too hard to read"
+          ]
+        },
+        {
+          "version": "1.29.16",
+          "date": "2026-12-24",
+          "title": "Connect GitHub by asking",
+          "notes": [
+            "Asking in chat to connect GitHub works: it opens GitHub's sign-in page in your browser, the same as the button in Settings",
+            "Before it saves a GitHub token from the chat, it shows whose account it is and asks you",
+            "Security: the OpenRouter sign-in only takes an answer to a sign-in you started"
+          ]
+        },
+        {
+          "version": "1.29.15",
+          "date": "2026-12-24",
+          "title": "Security fixes",
+          "notes": [
+            "Pitvane Agent now loads Windows components only from Windows itself, never from a file placed next to the program"
+          ]
+        },
+        {
+          "version": "1.29.14",
+          "date": "2026-12-24",
+          "title": "Safer phone link",
+          "notes": [
+            "A project page opened on your phone can no longer read the phone link's code, so it can't chat as you or press Approve"
+          ]
+        },
+        {
+          "version": "1.29.12",
+          "date": "2026-12-24",
+          "title": "Updates for everyone",
+          "notes": [
+            "Update checks work without a GitHub account: Pitvane Agent reads the public Pitvane catalog, and a new version still shows within seconds"
+          ]
+        },
+        {
+          "version": "1.29.11",
+          "date": "2026-12-24",
+          "title": "A simpler Playroom",
+          "notes": [
+            "The Playroom is a small card on the people button beside Settings: Create room, Join with key and your profile. It no longer opens a tab",
+            "The room's conversation fills the chat area, with one click back to your chat",
+            "Click an AI's name to ask it, rename a room, and reopen a saved room from the card",
+            "The bottom-left buttons sit on one row",
+            "A new update shows up within seconds of being uploaded: Pitvane checks every 10 seconds instead of every 10 minutes"
+          ]
+        },
+        {
+          "version": "1.29.10",
+          "date": "2026-12-19",
+          "title": "Your phone works as the PC's webcam",
+          "notes": [
+            "With no webcam, the camera panel, the camera tools and Studio (hand tracking and the face avatar) use your phone's camera through the phone link: open the phone page and press Camera",
+            "While the PC is using it, the phone sends live video (about 15 pictures a second) and goes back to one a second when it stops",
+            "Switch camera goes round the PC's cameras and then your phone"
+          ]
+        },
+        {
+          "version": "1.29.9",
+          "date": "2026-12-19",
+          "title": "Notepad in the preview no longer crashes",
+          "notes": [
+            "Windows 11 Notepad and other Store apps opened in the live preview are laid over the pane instead of put inside the Pitvane window, so right-clicking in them no longer brings up \"Notepad.exe - System Error: Unknown Hard Error\" and closing the tab closes them normally"
+          ]
+        },
+        {
+          "version": "1.29.8",
+          "date": "2026-12-19",
+          "title": "Modules can do much more",
+          "notes": [
+            "Modules can paint a backdrop behind the whole app, add buttons to the live preview and read its frame rate, run, screenshot and listen to the page or a desktop program in it",
+            "Modules can run commands on your PC once you switch on Allow host for them, with live output and an activity log in Modules",
+            "Modules can list voices and speak, open as a small popup, carry their own skill and tool server, and show what they did in the last 10 minutes",
+            "A module the agent makes or edits appears in the open window within about 2 seconds, no reload; Ctrl+Shift+M turns every module off at once"
+          ]
+        },
+        {
+          "version": "1.29.7",
+          "date": "2026-12-19",
+          "title": "Fixes from the seventh test pass",
+          "notes": [
+            "A worker that keeps a chat room shows the room, how often it may be woken per hour and its quiet hours on its card"
+          ]
+        },
+        {
+          "version": "1.29.6",
+          "date": "2026-12-18",
+          "title": "Fixes from the sixth test pass",
+          "notes": [
+            "The Modes menu fits in a short window and scrolls, so Read replies aloud at its top can always be clicked",
+            "A tool you stop shows Stopped: in its title as well as in grey",
+            "Pitvane's voice in a call no longer turns into a loud buzz partway through a line"
+          ]
+        },
+        {
+          "version": "1.29.5",
+          "date": "2026-12-18",
+          "title": "Fixes from the fifth test pass",
+          "notes": [
+            "A command you stop with Stop shows grey as Stopped by you, with the output it had so far, instead of looking finished",
+            "Recording on your phone keeps going after the screen locks or you switch apps: the parts are joined into one video on your PC",
+            "Signing in to Google: the Accounts card updates by itself as soon as you finish, and the button says Sign in to Google",
+            "A test copy with its own data folder opens next to your Pitvane Agent instead of quitting"
+          ]
+        },
+        {
+          "version": "1.29.4",
+          "date": "2026-12-18",
+          "title": "Fixes from the fourth test pass",
+          "notes": [
+            "Keep working now really keeps going when you ask for it in the chat or from your phone: each cycle and its plan show in the sidebar",
+            "3D model search shows a picture of every result before you download one, and works without opening a project",
+            "The usage ring warns when you will run out before your limit resets",
+            "The model list shows each model's price next to its context size and tools",
+            "Training: the loss chart is drawn full size with labels, and the time estimate uses how fast your PC actually was",
+            "A tool you stopped shows grey as Stopped by you, not as a red failure",
+            "Read replies aloud switches on from the Modes menu",
+            "Preview helpers: wait a moment between steps, click by selector, the pull bar shows progress, and drawing marks are kept",
+            "A room worker in its quiet hours or over its hourly limit tells you once why it isn't answering, and the joined-chats list shows it",
+            "Running Go tests reports the real number of failed packages and names each failing test (two failures no longer read as four)",
+            "The Files panel shows files you deleted (struck through, marked D) until you commit"
+          ]
+        },
+        {
+          "version": "1.29.3",
+          "date": "2026-12-18",
+          "title": "Fixes from the third test pass",
+          "notes": [
+            "Checking the preview page with code now shows the answer (it came back empty before)",
+            "Stopping a helper or worker no longer shows a red error badge: a stop you asked for is not an error",
+            "The \"this chat is very long\" note scrolls into view the moment it appears"
+          ]
+        },
+        {
+          "version": "1.29.2",
+          "date": "2026-12-18",
+          "title": "Fixes from the second test pass",
+          "notes": [
+            "Workers: text you edit in a held draft is what gets approved, even if you press Approve without saving first",
+            "Workers Calendar: drag a run to another day to reschedule it",
+            "Settings > Health: Export my data saves your chats, memory, tasks and settings (no keys) and checks the zip; uninstall saves one first",
+            "Settings > Phone: Wake another PC and check it came up, with the answer shown right there",
+            "The top bar says Google connected when you are signed in"
+          ]
+        },
+        {
+          "version": "1.29.1",
+          "date": "2026-12-18",
+          "title": "Fixes from a full test pass",
+          "notes": [
+            "Maps with several stops draw the road route with distance and time, and map tiles load in the app window",
+            "Right-click the tray icon to see running workers and helpers and pause, stop or open them",
+            "Health check: a Fix button for each problem, and uninstall saves an export of your chats and memory first",
+            "Settings: pick backup AI providers in order and test each connection; local models show whether they fit your GPU",
+            "Crashed MCP servers restart by themselves and the call is tried again",
+            "The tour, what's new, zoom and layout are remembered after you restart the app",
+            "F5 inside the preview reloads only the preview; Ctrl+L and panel zoom fixed",
+            "Drawing on the preview: the eyedropper picks the colour under the cursor",
+            "Share links can expire and be revoked from the Share box",
+            "Held worker drafts show their changes and can be edited before approving; the agent graph is readable and Stop shows at once",
+            "Thinking depth stays shown per chat; the long-chat note shows right after the turn",
+            "open_panel finds items on other Settings pages, app_screenshot crops to a named part of this window, reload_app reopens your chat where you were",
+            "GitHub publish dry runs are labelled as dry runs; worker errors show only the real error and failed runs show their tokens; library snippets carry integrity hashes; module updates say which version they updated from; helpers show their estimated cost",
+            "npm search shows real versions; Browser Control shows the helper status straight away",
+            "Analyzer shows which tools fail most and which are slowest; Khronos sample models download again; a phone-link crash fixed"
+          ]
+        },
+        {
+          "version": "1.29.0",
+          "date": "2026-12-17",
+          "title": "Seven areas upgraded at once",
+          "notes": [
+            "Preview: conditional breakpoints, rerun only failed tests, run notebook cells, key chords and drag paths, tabs that survive a restart, crop screenshots to one element",
+            "Chat: your own slash commands, typo-proof settings search, thinking depth per chat (Ctrl+Shift+T), share links that expire or can be revoked, export cards",
+            "Desktop: app_launch waits for the window, Wake-on-LAN confirms the PC woke, remembered clicks follow a moved window, install checks the version",
+            "Helpers: auto-restart crashed commands, agent_cli resumes sessions, room workers with rate limits and quiet hours, dry-run bulk actions",
+            "Models: Ollama pulls with progress, pause and a disk check, tool failure stats, module rollback and update checks, release dry runs",
+            "Memory and voice: bulk select, merge and de-duplicate memories, voice match strictness, talk over the voice to stop it, words light up as they are read, drop .glb/.obj/.fbx into Studio",
+            "Phone and accounts: clip the last 60 seconds of the phone camera, send to the phone clipboard, calendar overlap warnings, prompt-injection warnings on web and email results, git status colours in the project tree, Google permissions listed"
+          ]
+        },
+        {
+          "version": "1.28.46",
+          "date": "2026-12-17",
+          "title": "Chat on the phone screen tab",
+          "notes": [
+            "The phone's Screen tab also shows the chat under the stream, so you can watch your PC and talk to Pitvane at the same time."
+          ]
+        },
+        {
+          "version": "1.28.45",
+          "date": "2026-12-17",
+          "title": "Chat on the phone camera tab",
+          "notes": [
+            "The phone's Camera tab now shows the chat under the picture, so you can read what Pitvane sees and type without leaving the camera."
+          ]
+        },
+        {
+          "version": "1.28.44",
+          "date": "2026-12-17",
+          "title": "Phone QR code no longer points at a dead address",
+          "notes": [
+            "Cloudflare is handing out From anywhere addresses it never publishes (Safari: server can't be found). Pitvane now checks the address is really live before the QR code uses it; until then the QR code gives the Wi-Fi address, and it keeps trying for a working one."
+          ]
+        }
+      ]
+    }
+  ],
+  "launcher": {
+    "id": "pitvane-launcher",
+    "name": "Pitvane",
+    "version": "1.7.0",
+    "description": "",
+    "package": "https://github.com/MrFamilySize/pitvane/releases/download/v1.7.0/PitvaneSetup.exe",
+    "sha256": "f75cc734cd35ae81b71f3a546ece001aba9f52ac1041325050241007ac3a36af",
+    "sig": "Cfpx+Ix7sAPrIvVT1xBbxB1hsfoE4tY15+Tx4qFVNdb3q2xI2E+UOIALXtSx8kOKh0pfrQkp3yKeiFbt1g12Cg==",
+    "size": 9784832,
+    "changelog": [
+      {
+        "version": "1.7.0",
+        "date": "2026-12-25",
+        "title": "A new look",
+        "notes": [
+          "New logo and colours: navy with blue, or the new Light theme in Settings",
+          "Every app now shows its own logo and colours in Pitvane"
+        ]
+      },
+      {
+        "version": "1.6.4",
+        "date": "2026-12-24",
+        "title": "Security fixes",
+        "notes": [
+          "Pitvane now loads Windows components only from Windows itself, never from a file sitting next to the setup in your Downloads folder"
+        ]
+      },
+      {
+        "version": "1.6.3",
+        "date": "2026-12-24",
+        "title": "Downloads no longer crawl",
+        "notes": [
+          "When a download connection turns very slow, Pitvane switches to a new one and carries on from where it was"
+        ]
+      },
+      {
+        "version": "1.6.2",
+        "date": "2026-12-24",
+        "title": "The update box opens on every page",
+        "notes": [
+          "The update box now also opens on the sign-in, News and Settings pages",
+          "Two requests at the same moment can no longer mix up their details"
+        ]
+      },
+      {
+        "version": "1.6.1",
+        "date": "2026-12-24",
+        "title": "Downloads that stall start again",
+        "notes": [
+          "A download that stops responding is tried again by itself instead of hanging."
+        ]
+      },
+      {
+        "version": "1.6.0",
+        "date": "2026-12-24",
+        "title": "Pitvane updates itself",
+        "notes": [
+          "Pitvane tells you when a new version of itself is out and updates with one click. Apps you have open stay open.",
+          "If a new version doesn't start on your PC, the one you had comes back by itself.",
+          "Opening a newer PitvaneSetup.exe while Pitvane is open now updates it."
+        ]
+      }
+    ]
+  }
+}

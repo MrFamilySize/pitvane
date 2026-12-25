@@ -1,0 +1,21 @@
+{
+  "news": [
+    {
+      "id": "welcome-pitvane",
+      "title": "Welcome to Pitvane",
+      "date": "2026-12-15",
+      "tag": "Announcement",
+      "summary": "One home for every Pitvane app: sign in, see your library, install new apps and read what changed in each update.",
+      "body": "Pitvane is now the launcher for all Pitvane apps. Sign in with your Pitvane account and everything you've installed is in your Library.\n\nDiscover lists the apps you can download, each with its changelog, so you can see what's new before you install or update.\n\nNews like this lives here too, and Settings lets you manage your account and where Pitvane gets its apps."
+    },
+    {
+      "id": "agent-native",
+      "title": "Pitvane Agent is a native Windows app",
+      "date": "2026-12-14",
+      "tag": "Update",
+      "app": "pitvane-agent",
+      "summary": "Pitvane Agent now runs in its own WebView2 window instead of a browser, and updates through Pitvane.",
+      "body": "No more browser tabs: Pitvane Agent has its own window, zoom with Ctrl + and Ctrl -, and no browser menus.\n\nFrom 1.2.0 it lives inside Pitvane, which keeps it up to date."
+    }
+  ]
+}
