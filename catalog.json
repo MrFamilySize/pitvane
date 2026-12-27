@@ -242,16 +242,27 @@
     {
       "id": "pitvane-desk",
       "name": "Pitvane Desk",
-      "version": "0.17.4",
+      "version": "0.17.5",
       "description": "Asks what you're doing when you sign in, opens the right apps, and runs community-made desktop widgets.",
-      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-desk-0.17.4.zip",
-      "sha256": "cbdab593de1dbdf828f78b31e54703ee09621063afbf7bfa67c64f6f96d37ad0",
-      "sig": "wEzwn54hMMxtXcu2Nw+D1B9KrnqmJFmHy469mEpoZ9ZZHqtkUxvuZ5YaimQ+qTWbX8CRy1soN57o9fbRlYcYBQ==",
-      "size": 153468409,
+      "icon": "pitvane-desk-icon.svg",
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-desk-0.17.5.zip",
+      "sha256": "5ac1e42ec158db92b9df26b61d33bfb85672a80899b0d1d74f0f1a590dfabfab",
+      "sig": "1PukMmqdnuj/423z9CQIU5LgzeZeAO5M8QswA8buvmoEofe8wLR21poQlb9XznfxlAZO5F2uzwoXUpd37Tq2Dg==",
+      "size": 155430807,
       "tagline": "Start each session with the right apps, widgets, and wallpaper.",
       "accent": "#ffffff",
       "background": "#0d0d0f",
+      "mark": "pitvane-desk-mark.svg",
       "changelog": [
+        {
+          "version": "0.17.5",
+          "date": "2026-12-27",
+          "title": "Opens again",
+          "notes": [
+            "Fixed: Open said Pitvane Desk.exe could not be found after installing 0.17.4",
+            "The Pitvane Desk logo shows in the launcher again"
+          ]
+        },
         {
           "version": "0.17.4",
           "date": "2026-12-27",
