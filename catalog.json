@@ -242,36 +242,42 @@
     {
       "id": "pitvane-desk",
       "name": "Pitvane Desk",
-      "version": "0.17.2",
+      "version": "0.17.3",
       "description": "Asks what you're doing when you sign in, opens the right apps, and runs community-made desktop widgets.",
-      "icon": "pitvane-desk-icon.svg",
-      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-desk-0.17.2.zip",
-      "sha256": "496d1884e92db2fd4dfaa9fdacc497440c0a5341507b3f3a6112518abbfc1f4f",
-      "sig": "gRt8BI7SO0zf4QGMIMmZMLRKlcbqgxswtjM17XBhWa5hhqHPLUDundFiVWYkDwlJoyCwYKzKZrCE0u3SlseVBQ==",
-      "size": 155302099,
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-desk-0.17.3.zip",
+      "sha256": "d18fe8858edbb8206d55a5d6a24321460cdba680dac347ce9a14bf9b912585a2",
+      "sig": "lxxolk+duNpmQDWoNvZVsoYWgP2Ene4dQ6wnGmZbAxc8PKyLly9rrklcbo8PlvCvwXDyZVGCfR+bNqrUd3KkCg==",
+      "size": 155364265,
       "tagline": "Start each session with the right apps, widgets, and wallpaper.",
       "accent": "#ffffff",
       "background": "#0d0d0f",
-      "mark": "pitvane-desk-mark.svg",
       "changelog": [
         {
+          "version": "0.17.3",
           "date": "2026-12-27",
+          "title": "Startup fix",
+          "notes": [
+            "Fixed: app crashed on startup when installed through Pitvane launcher"
+          ]
+        },
+        {
+          "version": "0.17.2",
+          "date": "2026-12-27",
+          "title": "Now in Pitvane",
           "notes": [
             "Install and update Pitvane Desk from the Pitvane launcher",
             "Security: developer tools and remote debugging are disabled in the installed build",
             "Security: the main program ships compiled, and the code of its pages is shortened"
-          ],
-          "title": "Now in Pitvane",
-          "version": "0.17.2"
+          ]
         },
         {
+          "version": "0.17.1",
           "date": "2026-12-24",
+          "title": "Security hardening",
           "notes": [
             "Developer tools and remote debugging are blocked in the packaged build",
             "The main program ships compiled"
-          ],
-          "title": "Security hardening",
-          "version": "0.17.1"
+          ]
         }
       ]
     }
