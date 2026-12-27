@@ -247,6 +247,7 @@
       "icon": "pitvane-desk-icon.svg",
       "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-desk-0.17.2.zip",
       "sha256": "496d1884e92db2fd4dfaa9fdacc497440c0a5341507b3f3a6112518abbfc1f4f",
+      "sig": "gRt8BI7SO0zf4QGMIMmZMLRKlcbqgxswtjM17XBhWa5hhqHPLUDundFiVWYkDwlJoyCwYKzKZrCE0u3SlseVBQ==",
       "size": 155302099,
       "tagline": "Start each session with the right apps, widgets, and wallpaper.",
       "accent": "#ffffff",
