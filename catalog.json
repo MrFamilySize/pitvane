@@ -3,18 +3,26 @@
     {
       "id": "pitvane-agent",
       "name": "Pitvane Agent",
-      "version": "1.30.2",
+      "version": "1.30.3",
       "description": "Your AI that builds, remembers and keeps you on track.",
       "icon": "pitvane-agent-icon.svg",
-      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.30.2.zip",
-      "sha256": "8644a570160850dffff0ce701e18b998f7a9be0a226c2004480ac4d1bd9989ea",
-      "sig": "pdC7HmiDwc7h/Hh+GBgHOM6q9zqqDObak+HNrADxlBINAmXwK0aAasy6PW8cxHcMwGodRrX1Yj8HrMZ9epbCAw==",
-      "size": 7754202,
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.30.3.zip",
+      "sha256": "2cc105e01f636549d13dcc1c9a0e424b8f77d18d52285e52220e731b54fc3d5d",
+      "sig": "TdSkXkcw5K53Z24XSb2c2TDnyE7tLgIWzgnmwqgnJXHhH0Fz3AkjHshMQvSXwn+JJp3VYDTegDfTyPfeZQ8cAA==",
+      "size": 7753068,
       "tagline": "Your AI that builds, remembers and keeps you on track.",
       "accent": "#a3e635",
       "background": "#0b120c",
       "mark": "pitvane-agent-mark.svg",
       "changelog": [
+        {
+          "version": "1.30.3",
+          "date": "2026-12-27",
+          "title": "Show brings the app forward reliably",
+          "notes": [
+            "Fixed: clicking Show or Open in Pitvane sometimes said the app was open but the window never appeared"
+          ]
+        },
         {
           "version": "1.30.2",
           "date": "2026-12-25",
@@ -227,14 +235,6 @@
             "Models: Ollama pulls with progress, pause and a disk check, tool failure stats, module rollback and update checks, release dry runs",
             "Memory and voice: bulk select, merge and de-duplicate memories, voice match strictness, talk over the voice to stop it, words light up as they are read, drop .glb/.obj/.fbx into Studio",
             "Phone and accounts: clip the last 60 seconds of the phone camera, send to the phone clipboard, calendar overlap warnings, prompt-injection warnings on web and email results, git status colours in the project tree, Google permissions listed"
-          ]
-        },
-        {
-          "version": "1.28.46",
-          "date": "2026-12-17",
-          "title": "Chat on the phone screen tab",
-          "notes": [
-            "The phone's Screen tab also shows the chat under the stream, so you can watch your PC and talk to Pitvane at the same time."
           ]
         }
       ]
