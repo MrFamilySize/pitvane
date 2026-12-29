@@ -3,18 +3,26 @@
     {
       "id": "pitvane-agent",
       "name": "Pitvane Agent",
-      "version": "1.31.0",
+      "version": "1.31.1",
       "description": "Your AI that builds, remembers and keeps you on track.",
       "icon": "pitvane-agent-icon.svg",
-      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.31.0.zip",
-      "sha256": "20dee9eb9915e9d21a329a2d7f9524286224e237b89dc622e780c00a5832204d",
-      "sig": "465/mh5KSZ77ryF0RsuW2XmKonE46LZdrlV97oMMJpfl/nH4l6WQl3b1S/ttsCp+MXNPGyEQbTxXvuMinFhXBQ==",
-      "size": 8015460,
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.31.1.zip",
+      "sha256": "db6cc2141aabdfda16f816f38ae1e0f6bbf693f932d64daadb86504b4b80a790",
+      "sig": "aa4rVzIGypXiICZVcZX/cIVZ0pHDyqNkCApcU7Ca3DdwsRrnU9MUgolOHJKYQYxJ9sRajXX1O276dTsOGBECAA==",
+      "size": 8014961,
       "tagline": "Your AI that builds, remembers and keeps you on track.",
       "accent": "#a3e635",
       "background": "#0b120c",
       "mark": "pitvane-agent-mark.svg",
       "changelog": [
+        {
+          "version": "1.31.1",
+          "date": "2026-12-29",
+          "title": "Memory cards have room again",
+          "notes": [
+            "Fixed: in the Void's Gallery and Timeline, a long \"What you care about\" list squeezed the memory cards down to a sliver"
+          ]
+        },
         {
           "version": "1.31.0",
           "date": "2026-12-29",
@@ -214,28 +222,6 @@
             "Settings > Health: Export my data saves your chats, memory, tasks and settings (no keys) and checks the zip; uninstall saves one first",
             "Settings > Phone: Wake another PC and check it came up, with the answer shown right there",
             "The top bar says Google connected when you are signed in"
-          ]
-        },
-        {
-          "version": "1.29.1",
-          "date": "2026-12-18",
-          "title": "Fixes from a full test pass",
-          "notes": [
-            "Maps with several stops draw the road route with distance and time, and map tiles load in the app window",
-            "Right-click the tray icon to see running workers and helpers and pause, stop or open them",
-            "Health check: a Fix button for each problem, and uninstall saves an export of your chats and memory first",
-            "Settings: pick backup AI providers in order and test each connection; local models show whether they fit your GPU",
-            "Crashed MCP servers restart by themselves and the call is tried again",
-            "The tour, what's new, zoom and layout are remembered after you restart the app",
-            "F5 inside the preview reloads only the preview; Ctrl+L and panel zoom fixed",
-            "Drawing on the preview: the eyedropper picks the colour under the cursor",
-            "Share links can expire and be revoked from the Share box",
-            "Held worker drafts show their changes and can be edited before approving; the agent graph is readable and Stop shows at once",
-            "Thinking depth stays shown per chat; the long-chat note shows right after the turn",
-            "open_panel finds items on other Settings pages, app_screenshot crops to a named part of this window, reload_app reopens your chat where you were",
-            "GitHub publish dry runs are labelled as dry runs; worker errors show only the real error and failed runs show their tokens; library snippets carry integrity hashes; module updates say which version they updated from; helpers show their estimated cost",
-            "npm search shows real versions; Browser Control shows the helper status straight away",
-            "Analyzer shows which tools fail most and which are slowest; Khronos sample models download again; a phone-link crash fixed"
           ]
         }
       ]
