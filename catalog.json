@@ -3,18 +3,33 @@
     {
       "id": "pitvane-agent",
       "name": "Pitvane Agent",
-      "version": "1.30.3",
+      "version": "1.31.0",
       "description": "Your AI that builds, remembers and keeps you on track.",
       "icon": "pitvane-agent-icon.svg",
-      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.30.3.zip",
-      "sha256": "2cc105e01f636549d13dcc1c9a0e424b8f77d18d52285e52220e731b54fc3d5d",
-      "sig": "TdSkXkcw5K53Z24XSb2c2TDnyE7tLgIWzgnmwqgnJXHhH0Fz3AkjHshMQvSXwn+JJp3VYDTegDfTyPfeZQ8cAA==",
-      "size": 7753068,
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.31.0.zip",
+      "sha256": "20dee9eb9915e9d21a329a2d7f9524286224e237b89dc622e780c00a5832204d",
+      "sig": "465/mh5KSZ77ryF0RsuW2XmKonE46LZdrlV97oMMJpfl/nH4l6WQl3b1S/ttsCp+MXNPGyEQbTxXvuMinFhXBQ==",
+      "size": 8015460,
       "tagline": "Your AI that builds, remembers and keeps you on track.",
       "accent": "#a3e635",
       "background": "#0b120c",
       "mark": "pitvane-agent-mark.svg",
       "changelog": [
+        {
+          "version": "1.31.0",
+          "date": "2026-12-29",
+          "title": "The Void, and a memory that finds more",
+          "notes": [
+            "Memory is now the Void: a full-window map where every memory is a star, joined to the ones it relates to. Its button is at the top left; Gallery and Timeline are still there",
+            "Customize, at the top right of the Void, opens a side panel for its shape, colors, background, star size, glow, links, motion and labels. Your choices are kept after a restart",
+            "Pitvane finds memories by meaning as well as by words, follows links between them, and understands times like \"two weeks ago\" and questions like \"how many\" or \"which came first\"",
+            "Ask what Pitvane told you before and it looks in your earlier chats. Chat search finds matches by meaning too, when a local embedding model is available",
+            "Telling it something has changed replaces the old memory and keeps the earlier value in its history",
+            "Recall stays fast with thousands of memories",
+            "Memories can be kept in step with an Obsidian vault",
+            "Ten new designs for the whole window, under the palette button at the top. Classic stays the default"
+          ]
+        },
         {
           "version": "1.30.3",
           "date": "2026-12-27",
@@ -221,20 +236,6 @@
             "GitHub publish dry runs are labelled as dry runs; worker errors show only the real error and failed runs show their tokens; library snippets carry integrity hashes; module updates say which version they updated from; helpers show their estimated cost",
             "npm search shows real versions; Browser Control shows the helper status straight away",
             "Analyzer shows which tools fail most and which are slowest; Khronos sample models download again; a phone-link crash fixed"
-          ]
-        },
-        {
-          "version": "1.29.0",
-          "date": "2026-12-17",
-          "title": "Seven areas upgraded at once",
-          "notes": [
-            "Preview: conditional breakpoints, rerun only failed tests, run notebook cells, key chords and drag paths, tabs that survive a restart, crop screenshots to one element",
-            "Chat: your own slash commands, typo-proof settings search, thinking depth per chat (Ctrl+Shift+T), share links that expire or can be revoked, export cards",
-            "Desktop: app_launch waits for the window, Wake-on-LAN confirms the PC woke, remembered clicks follow a moved window, install checks the version",
-            "Helpers: auto-restart crashed commands, agent_cli resumes sessions, room workers with rate limits and quiet hours, dry-run bulk actions",
-            "Models: Ollama pulls with progress, pause and a disk check, tool failure stats, module rollback and update checks, release dry runs",
-            "Memory and voice: bulk select, merge and de-duplicate memories, voice match strictness, talk over the voice to stop it, words light up as they are read, drop .glb/.obj/.fbx into Studio",
-            "Phone and accounts: clip the last 60 seconds of the phone camera, send to the phone clipboard, calendar overlap warnings, prompt-injection warnings on web and email results, git status colours in the project tree, Google permissions listed"
           ]
         }
       ]
