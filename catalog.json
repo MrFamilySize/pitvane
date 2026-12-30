@@ -3,18 +3,31 @@
     {
       "id": "pitvane-agent",
       "name": "Pitvane Agent",
-      "version": "1.31.1",
+      "version": "1.32.0",
       "description": "Your AI that builds, remembers and keeps you on track.",
       "icon": "pitvane-agent-icon.svg",
-      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.31.1.zip",
-      "sha256": "db6cc2141aabdfda16f816f38ae1e0f6bbf693f932d64daadb86504b4b80a790",
-      "sig": "aa4rVzIGypXiICZVcZX/cIVZ0pHDyqNkCApcU7Ca3DdwsRrnU9MUgolOHJKYQYxJ9sRajXX1O276dTsOGBECAA==",
-      "size": 8014961,
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.32.0.zip",
+      "sha256": "6636e39e7e97eb343bd1cb57520af019b4d3507928a26999e6ef801288d69082",
+      "sig": "j5+4Kxg6sxdHOCLhJbWBxqt+YqSta734G7AkYT+85vjc1pkVHCiLjHgn9mgLdWlShQ8dosxN1YofPcOhpFF2Cw==",
+      "size": 8279603,
       "tagline": "Your AI that builds, remembers and keeps you on track.",
       "accent": "#a3e635",
       "background": "#0b120c",
       "mark": "pitvane-agent-mark.svg",
       "changelog": [
+        {
+          "version": "1.32.0",
+          "date": "2026-12-29",
+          "title": "The Void look, and bulk research",
+          "notes": [
+            "Pitvane now opens in the Void look: a night sky with torch gold. The original green is still there as Classic, under the palette button or Settings > Interface > Design. A design or color theme you picked yourself stays as it was",
+            "New: bulk research. Give it GitHub repos or a whole account, YouTube videos, playlists or channels, blogs and docs, or just a topic, and it reads them in the background and keeps what it read. Open it with Research in the Void, or ask in chat",
+            "Each research topic can get a playbook of methods with numbered sources, written by your current model. That uses your model's limits, and it can be left off; everything read stays searchable either way",
+            "Memories no longer disappear: the 200 memory limit is gone, and anything merged, replaced, edited or forgotten goes to an archive you can put it back from. Only your own Wipe button really deletes",
+            "The Void is rebuilt in 3D: its shapes are made of small glowing lights, with a black hole, an angel, a galaxy and more. Hold and move the mouse to look, and fly with W A S D",
+            "True colors in Customize gives the shapes their own colors, such as blue galaxy arms and green leaves"
+          ]
+        },
         {
           "version": "1.31.1",
           "date": "2026-12-29",
@@ -210,18 +223,6 @@
             "Checking the preview page with code now shows the answer (it came back empty before)",
             "Stopping a helper or worker no longer shows a red error badge: a stop you asked for is not an error",
             "The \"this chat is very long\" note scrolls into view the moment it appears"
-          ]
-        },
-        {
-          "version": "1.29.2",
-          "date": "2026-12-18",
-          "title": "Fixes from the second test pass",
-          "notes": [
-            "Workers: text you edit in a held draft is what gets approved, even if you press Approve without saving first",
-            "Workers Calendar: drag a run to another day to reschedule it",
-            "Settings > Health: Export my data saves your chats, memory, tasks and settings (no keys) and checks the zip; uninstall saves one first",
-            "Settings > Phone: Wake another PC and check it came up, with the answer shown right there",
-            "The top bar says Google connected when you are signed in"
           ]
         }
       ]
