@@ -3,18 +3,33 @@
     {
       "id": "pitvane-agent",
       "name": "Pitvane Agent",
-      "version": "1.33.0",
+      "version": "1.34.0",
       "description": "Your AI that builds, remembers and keeps you on track.",
       "icon": "pitvane-agent-icon.svg",
-      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.33.0.zip",
-      "sha256": "10e0e9575c7e604d4fd15bcce867b58c1e42731ba6bd772181e68260c3b4956d",
-      "sig": "00VJrlTogXlTn2qmvCefH6emkSakJoXcjnQrtwH0Vl3S6UgwfQHC7Onh13XCzFqWc2xvtr5GgD3YlehkgP/cAA==",
-      "size": 8373607,
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.34.0.zip",
+      "sha256": "56a9e66a84fc86d28fd714830ef19e89d672c642cb994e337874fa05febb3dcb",
+      "sig": "OhqoelQjcLYisBzPxY0iDsxVFQ/v0D1nkcpB1NgM8JhxIOhONN4HUz++d7bLsQOOXqtINfE3K7GGMicN5o8xBw==",
+      "size": 8600013,
       "tagline": "Your AI that builds, remembers and keeps you on track.",
       "accent": "#a3e635",
       "background": "#0b120c",
       "mark": "pitvane-agent-mark.svg",
       "changelog": [
+        {
+          "version": "1.34.0",
+          "date": "2026-12-30",
+          "title": "New settings, Projects and a Playroom for friends",
+          "notes": [
+            "Settings is rebuilt and opens from the top right. It starts on an Overview of what is set now, every page is sorted into named groups, and options you rarely need are folded away",
+            "New: Projects, a full page at the top with each project as a card. Open one to see its chats and files",
+            "The Playroom is now a place of its own at the top, next to the Crew. Friends join with an invite link, from a browser or from their own Pitvane. Your IP address stays hidden unless you switch that off",
+            "Work together in the Playroom: show the project you are working on, let friends look at it, change its files or ask your AI for something",
+            "New: a GitHub button for a shared project. It makes a private GitHub project and keeps the folder the same on both computers. If two people change the same lines, both versions are kept",
+            "The message bar is calmer, with less on screen at once",
+            "The Void look is now violet all the way through, without the yellow",
+            "Usage, Analyzer, Charts, Model DNA and the other Insights tabs are redrawn, and the rest of the tabs are tidied up"
+          ]
+        },
         {
           "version": "1.33.0",
           "date": "2026-12-30",
@@ -208,24 +223,6 @@
             "Recording on your phone keeps going after the screen locks or you switch apps: the parts are joined into one video on your PC",
             "Signing in to Google: the Accounts card updates by itself as soon as you finish, and the button says Sign in to Google",
             "A test copy with its own data folder opens next to your Pitvane Agent instead of quitting"
-          ]
-        },
-        {
-          "version": "1.29.4",
-          "date": "2026-12-18",
-          "title": "Fixes from the fourth test pass",
-          "notes": [
-            "Keep working now really keeps going when you ask for it in the chat or from your phone: each cycle and its plan show in the sidebar",
-            "3D model search shows a picture of every result before you download one, and works without opening a project",
-            "The usage ring warns when you will run out before your limit resets",
-            "The model list shows each model's price next to its context size and tools",
-            "Training: the loss chart is drawn full size with labels, and the time estimate uses how fast your PC actually was",
-            "A tool you stopped shows grey as Stopped by you, not as a red failure",
-            "Read replies aloud switches on from the Modes menu",
-            "Preview helpers: wait a moment between steps, click by selector, the pull bar shows progress, and drawing marks are kept",
-            "A room worker in its quiet hours or over its hourly limit tells you once why it isn't answering, and the joined-chats list shows it",
-            "Running Go tests reports the real number of failed packages and names each failing test (two failures no longer read as four)",
-            "The Files panel shows files you deleted (struck through, marked D) until you commit"
           ]
         }
       ]
