@@ -3,18 +3,31 @@
     {
       "id": "pitvane-agent",
       "name": "Pitvane Agent",
-      "version": "1.32.0",
+      "version": "1.33.0",
       "description": "Your AI that builds, remembers and keeps you on track.",
       "icon": "pitvane-agent-icon.svg",
-      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.32.0.zip",
-      "sha256": "6636e39e7e97eb343bd1cb57520af019b4d3507928a26999e6ef801288d69082",
-      "sig": "j5+4Kxg6sxdHOCLhJbWBxqt+YqSta734G7AkYT+85vjc1pkVHCiLjHgn9mgLdWlShQ8dosxN1YofPcOhpFF2Cw==",
-      "size": 8279603,
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.33.0.zip",
+      "sha256": "10e0e9575c7e604d4fd15bcce867b58c1e42731ba6bd772181e68260c3b4956d",
+      "sig": "00VJrlTogXlTn2qmvCefH6emkSakJoXcjnQrtwH0Vl3S6UgwfQHC7Onh13XCzFqWc2xvtr5GgD3YlehkgP/cAA==",
+      "size": 8373607,
       "tagline": "Your AI that builds, remembers and keeps you on track.",
       "accent": "#a3e635",
       "background": "#0b120c",
       "mark": "pitvane-agent-mark.svg",
       "changelog": [
+        {
+          "version": "1.33.0",
+          "date": "2026-12-30",
+          "title": "The Crew, and workers that learn",
+          "notes": [
+            "New: the Crew, next to the Void. Your agents and workers are people in an office floating in the night sky, and you can see what each one is doing, open its card, start new ones and answer what is waiting for your OK",
+            "Workers now keep a notebook between runs, so they build on what they already did instead of starting over. Open it with Notebook on a worker to read it, add to it or take something out",
+            "Workers learn from your answers: when you approve, change or dismiss a draft you can say why, and the worker reads that on its next run",
+            "New: a checker. A second agent can go over a worker's or agent's work and send it back if it falls short. It is off until you turn it on, and it uses extra tokens",
+            "You can do all of this from chat too, such as telling a worker what to remember or asking for its work to be checked",
+            "Fixed: with only two or three memories saved, an unrelated one could rank level with the right one"
+          ]
+        },
         {
           "version": "1.32.0",
           "date": "2026-12-29",
@@ -213,16 +226,6 @@
             "A room worker in its quiet hours or over its hourly limit tells you once why it isn't answering, and the joined-chats list shows it",
             "Running Go tests reports the real number of failed packages and names each failing test (two failures no longer read as four)",
             "The Files panel shows files you deleted (struck through, marked D) until you commit"
-          ]
-        },
-        {
-          "version": "1.29.3",
-          "date": "2026-12-18",
-          "title": "Fixes from the third test pass",
-          "notes": [
-            "Checking the preview page with code now shows the answer (it came back empty before)",
-            "Stopping a helper or worker no longer shows a red error badge: a stop you asked for is not an error",
-            "The \"this chat is very long\" note scrolls into view the moment it appears"
           ]
         }
       ]
