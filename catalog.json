@@ -3,18 +3,35 @@
     {
       "id": "pitvane-agent",
       "name": "Pitvane Agent",
-      "version": "1.34.1",
+      "version": "1.35.0",
       "description": "Your AI that builds, remembers and keeps you on track.",
       "icon": "pitvane-agent-icon.svg",
-      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.34.1.zip",
-      "sha256": "d45c0d0a5c96834e959adbe91d66064ff6c6e36e605f02eb756af776839fee78",
-      "sig": "Ehcq1WOJ7wjXPbl7wNTfy8MrvZYxh2rWcRFP56YogC6tYHPy6RUCFOQw0Kr4goTbAgmR+crqCAoB+uEti7hYAw==",
-      "size": 8599757,
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.35.0.zip",
+      "sha256": "a18cf202a778a86c9ccb2c0f500b6d1db3bb1ae529ad3db2352573f47be887cd",
+      "sig": "77IFzI93skG+yDW0eYVh/o3bHBIU0HNz3u6pbLnQ93rogbkJKoAolEf3LmQRFciIJgHFzJeRxo0mpCyPfryICA==",
+      "size": 8751766,
       "tagline": "Your AI that builds, remembers and keeps you on track.",
       "accent": "#a3e635",
       "background": "#0b120c",
       "mark": "pitvane-agent-mark.svg",
       "changelog": [
+        {
+          "version": "1.35.0",
+          "date": "2027-01-01",
+          "title": "Undo, safer memories and a steadier AI",
+          "notes": [
+            "New: Undo. When a reply changes files, a button under it puts them back, and you can change your mind again",
+            "New: when the AI says it is done, Pitvane can run the project's own tests and send failures back to be fixed. It asks before running them",
+            "Your memories are safer: similar ones are both kept, and a memory file that can't be read is never written over",
+            "The AI now asks before it replaces a file in another project, and before it makes a module. New modules start switched off",
+            "The steps the AI takes are folded into one Tools used row, so the chat is easier to read",
+            "A live line says in plain words what the AI is doing. A model that goes silent is noticed instead of waited on forever",
+            "Common mistakes in commands are corrected before they run, and programs a command leaves running are listed so you can stop them",
+            "Claude: broken or empty replies are asked for again instead of ending the job, and more of each chat is reused, which uses less of your plan",
+            "Workspace is down from 8 pages to 5 and redrawn",
+            "Many smaller fixes across chats, files, the Playroom and the phone page"
+          ]
+        },
         {
           "version": "1.34.1",
           "date": "2026-12-31",
@@ -212,16 +229,6 @@
           "title": "Fixes from the seventh test pass",
           "notes": [
             "A worker that keeps a chat room shows the room, how often it may be woken per hour and its quiet hours on its card"
-          ]
-        },
-        {
-          "version": "1.29.6",
-          "date": "2026-12-18",
-          "title": "Fixes from the sixth test pass",
-          "notes": [
-            "The Modes menu fits in a short window and scrolls, so Read replies aloud at its top can always be clicked",
-            "A tool you stop shows Stopped: in its title as well as in grey",
-            "Pitvane's voice in a call no longer turns into a loud buzz partway through a line"
           ]
         }
       ]
