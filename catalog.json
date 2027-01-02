@@ -3,18 +3,27 @@
     {
       "id": "pitvane-agent",
       "name": "Pitvane Agent",
-      "version": "1.37.0",
+      "version": "1.38.0",
       "description": "Your AI that builds, remembers and keeps you on track.",
       "icon": "pitvane-agent-icon.svg",
-      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.37.0.zip",
-      "sha256": "e44c047e4f7c092ba0aa1c7e40c6c798612a676caa0b448b53a6c0b6ae791241",
-      "sig": "fIkC2WsqQnFc90HzJFYkmG7meFzLyu8ISTMJVwKjez429Th6Miv+CfEM5q7quuLcq/1XlxLmzuniptmEW2osBw==",
-      "size": 8882275,
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.38.0.zip",
+      "sha256": "710a1158667059c6bb07259417193b22d1f90063b056f24816918a432e6f5840",
+      "sig": "apppImvIcK97AGYLKioBP+fdMPh2tRx9bl1ERS8AxWEaRPfIMHdjMtlOTM3RnpmKDJcYmeAWb87lexNDZDh1DQ==",
+      "size": 8883117,
       "tagline": "Your AI that builds, remembers and keeps you on track.",
       "accent": "#a3e635",
       "background": "#0b120c",
       "mark": "pitvane-agent-mark.svg",
       "changelog": [
+        {
+          "version": "1.38.0",
+          "date": "2027-01-02",
+          "title": "A slim rail for navigation, and a cleaner top bar",
+          "notes": [
+            "New: the top bar keeps only the name, Settings and the window buttons; everywhere you can go sits on a labelled rail down the left edge",
+            "New: Workspace still opens as a dropdown, now beside its button"
+          ]
+        },
         {
           "version": "1.37.0",
           "date": "2027-01-02",
@@ -229,14 +238,6 @@
             "With no webcam, the camera panel, the camera tools and Studio (hand tracking and the face avatar) use your phone's camera through the phone link: open the phone page and press Camera",
             "While the PC is using it, the phone sends live video (about 15 pictures a second) and goes back to one a second when it stops",
             "Switch camera goes round the PC's cameras and then your phone"
-          ]
-        },
-        {
-          "version": "1.29.9",
-          "date": "2026-12-19",
-          "title": "Notepad in the preview no longer crashes",
-          "notes": [
-            "Windows 11 Notepad and other Store apps opened in the live preview are laid over the pane instead of put inside the Pitvane window, so right-clicking in them no longer brings up \"Notepad.exe - System Error: Unknown Hard Error\" and closing the tab closes them normally"
           ]
         }
       ]
