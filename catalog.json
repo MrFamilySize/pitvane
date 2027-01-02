@@ -3,18 +3,36 @@
     {
       "id": "pitvane-agent",
       "name": "Pitvane Agent",
-      "version": "1.35.0",
+      "version": "1.36.0",
       "description": "Your AI that builds, remembers and keeps you on track.",
       "icon": "pitvane-agent-icon.svg",
-      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.35.0.zip",
-      "sha256": "a18cf202a778a86c9ccb2c0f500b6d1db3bb1ae529ad3db2352573f47be887cd",
-      "sig": "77IFzI93skG+yDW0eYVh/o3bHBIU0HNz3u6pbLnQ93rogbkJKoAolEf3LmQRFciIJgHFzJeRxo0mpCyPfryICA==",
-      "size": 8751766,
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.36.0.zip",
+      "sha256": "a971045f21a7c41b1b0464f8a3cb973d3d199a6e670ab4311f5ba6ef5ae9f32d",
+      "sig": "4VhArob0PuO66VJFRm7fdug2FHdEEmFxU3V3Df6NTbvDUKsx0r/RR+5pbAuL/k4ntqws/SNhGMTfoF4WxDdRDw==",
+      "size": 8863193,
       "tagline": "Your AI that builds, remembers and keeps you on track.",
       "accent": "#a3e635",
       "background": "#0b120c",
       "mark": "pitvane-agent-mark.svg",
       "changelog": [
+        {
+          "version": "1.36.0",
+          "date": "2027-01-01",
+          "title": "Sturdier all round, and it finds what broke",
+          "notes": [
+            "New: ask \"when did this break?\" and the AI can run a test on older versions of your project to find the change that did it. Your project itself is not touched",
+            "New: the AI can look up where things are defined and used in a project without opening every file",
+            "New: the Analyzer shows what failed this week, grouped, next to the week before",
+            "If a model turns down an ordinary request, Pitvane asks once more without your memories and other notes",
+            "Much quicker to open when you have thousands of chats, and quicker with thousands of memories",
+            "A crash in a background job no longer closes the app, and saves wait for a file another program is using",
+            "Terminal: broken output and resizing no longer crash or garble it",
+            "Chat: links, tables, headings and deep quotes show correctly, and Copy buttons say when they could not copy",
+            "Claude sign-in tells you at once when it fails, and can be cancelled cleanly",
+            "Small local models: a tool call written as plain text now runs instead of being shown",
+            "Many smaller fixes from a night of stress testing"
+          ]
+        },
         {
           "version": "1.35.0",
           "date": "2027-01-01",
@@ -221,14 +239,6 @@
             "Modules can run commands on your PC once you switch on Allow host for them, with live output and an activity log in Modules",
             "Modules can list voices and speak, open as a small popup, carry their own skill and tool server, and show what they did in the last 10 minutes",
             "A module the agent makes or edits appears in the open window within about 2 seconds, no reload; Ctrl+Shift+M turns every module off at once"
-          ]
-        },
-        {
-          "version": "1.29.7",
-          "date": "2026-12-19",
-          "title": "Fixes from the seventh test pass",
-          "notes": [
-            "A worker that keeps a chat room shows the room, how often it may be woken per hour and its quiet hours on its card"
           ]
         }
       ]
