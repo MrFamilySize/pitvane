@@ -308,13 +308,29 @@
   "launcher": {
     "id": "pitvane-launcher",
     "name": "Pitvane",
-    "version": "1.7.1",
+    "version": "1.8.0",
     "description": "",
-    "package": "https://github.com/MrFamilySize/pitvane/releases/download/v1.7.1/PitvaneSetup.exe",
-    "sha256": "6b1e775e77d32ce5d5d29293f906070c5acc998b1389334a0b12708b563d67a8",
-    "sig": "oLbiv744T9qIvVC/d0/adxEZrd8rT1F3D21a23wa8YcwZWpOyYXqZMNp+yA/brE/oWdkT2X02ZwXBzSh6BXaBg==",
-    "size": 9785344,
+    "package": "https://github.com/MrFamilySize/pitvane/releases/download/v1.8.0/PitvaneSetup.exe",
+    "sha256": "9839e9ef5a8319c124557dede3ed679a7ab5a6dadc9d9186b436fbe9409013fc",
+    "sig": "zll2WII8c9UvJ+PI4jgFHqvWjisqaLabHi2Z7ClGJVKY8rlCgNPRzqtqGBNe9tV6ZmSnqumemFUCWRHDegAhBQ==",
+    "size": 9822208,
     "changelog": [
+      {
+        "version": "1.8.0",
+        "date": "2027-01-02",
+        "title": "A bad update undoes itself",
+        "notes": [
+          "New: if an app's new version doesn't start after an update, Pitvane puts the version you had back by itself. Works with Pitvane Agent 1.39.0 and later"
+        ]
+      },
+      {
+        "version": "1.7.2",
+        "date": "2026-12-27",
+        "title": "Show brings the app forward reliably",
+        "notes": [
+          "Fixed: clicking Show or Open sometimes said the app was open but the window never appeared"
+        ]
+      },
       {
         "version": "1.7.1",
         "date": "2026-12-25",
