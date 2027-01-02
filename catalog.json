@@ -3,18 +3,35 @@
     {
       "id": "pitvane-agent",
       "name": "Pitvane Agent",
-      "version": "1.38.1",
+      "version": "1.39.0",
       "description": "Your AI that builds, remembers and keeps you on track.",
       "icon": "pitvane-agent-icon.svg",
-      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.38.1.zip",
-      "sha256": "f35ac616e2495bb0024a7ee4a9f85998535d68ed124ec99818125b4d1aed080f",
-      "sig": "Kgv2uQnVm0CI0bRqWLsja2bMhpu9LlQVG+7cIhUCU31RPW4B2LoTVxOUs3eDQ4DXIvAU3/IAYyIFtabMBMO2Bw==",
-      "size": 8882439,
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.39.0.zip",
+      "sha256": "14c944576367a25c52b295cd8388d919d1c3550afa19236faf4e145f961a64ea",
+      "sig": "DQ+Sp5mEZsA+wUgqlKVWacW5p29J5JpwIlNhe2WbRpYB8C6OFxCXsrox5jVdNoXyUZSHc3d9CboJIXymcKG/Ag==",
+      "size": 8983476,
       "tagline": "Your AI that builds, remembers and keeps you on track.",
       "accent": "#a3e635",
       "background": "#0b120c",
       "mark": "pitvane-agent-mark.svg",
       "changelog": [
+        {
+          "version": "1.39.0",
+          "date": "2027-01-02",
+          "title": "Updates that fail are undone",
+          "notes": [
+            "New: Pitvane Agent tells the launcher when it has started properly, so an update that doesn't start is undone by itself. Needs Pitvane 1.8.0",
+            "New, only for people who can push to Pitvane's own source: a Self page where Pitvane fixes its own code in a separate copy, tests it, and waits for you to press Ship or Discard"
+          ]
+        },
+        {
+          "version": "1.38.1",
+          "date": "2027-01-02",
+          "title": "Design can be changed back",
+          "notes": [
+            "Fixed: after picking the Classic design, the Design picker could not be used to pick another one"
+          ]
+        },
         {
           "version": "1.38.0",
           "date": "2027-01-02",
@@ -34,7 +51,7 @@
           ]
         },
         {
-          "version": "1.37.0",
+          "version": "1.36.0",
           "date": "2027-01-01",
           "title": "Sturdier all round, and it finds what broke",
           "notes": [
@@ -216,28 +233,6 @@
           "title": "Updates for everyone",
           "notes": [
             "Update checks work without a GitHub account: Pitvane Agent reads the public Pitvane catalog, and a new version still shows within seconds"
-          ]
-        },
-        {
-          "version": "1.29.11",
-          "date": "2026-12-24",
-          "title": "A simpler Playroom",
-          "notes": [
-            "The Playroom is a small card on the people button beside Settings: Create room, Join with key and your profile. It no longer opens a tab",
-            "The room's conversation fills the chat area, with one click back to your chat",
-            "Click an AI's name to ask it, rename a room, and reopen a saved room from the card",
-            "The bottom-left buttons sit on one row",
-            "A new update shows up within seconds of being uploaded: Pitvane checks every 10 seconds instead of every 10 minutes"
-          ]
-        },
-        {
-          "version": "1.29.10",
-          "date": "2026-12-19",
-          "title": "Your phone works as the PC's webcam",
-          "notes": [
-            "With no webcam, the camera panel, the camera tools and Studio (hand tracking and the face avatar) use your phone's camera through the phone link: open the phone page and press Camera",
-            "While the PC is using it, the phone sends live video (about 15 pictures a second) and goes back to one a second when it stops",
-            "Switch camera goes round the PC's cameras and then your phone"
           ]
         }
       ]
