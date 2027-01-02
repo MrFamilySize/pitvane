@@ -3,20 +3,29 @@
     {
       "id": "pitvane-agent",
       "name": "Pitvane Agent",
-      "version": "1.36.0",
+      "version": "1.37.0",
       "description": "Your AI that builds, remembers and keeps you on track.",
       "icon": "pitvane-agent-icon.svg",
-      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.36.0.zip",
-      "sha256": "a971045f21a7c41b1b0464f8a3cb973d3d199a6e670ab4311f5ba6ef5ae9f32d",
-      "sig": "4VhArob0PuO66VJFRm7fdug2FHdEEmFxU3V3Df6NTbvDUKsx0r/RR+5pbAuL/k4ntqws/SNhGMTfoF4WxDdRDw==",
-      "size": 8863193,
+      "package": "https://github.com/MrFamilySize/pitvane/releases/download/apps/pitvane-agent-1.37.0.zip",
+      "sha256": "e44c047e4f7c092ba0aa1c7e40c6c798612a676caa0b448b53a6c0b6ae791241",
+      "sig": "fIkC2WsqQnFc90HzJFYkmG7meFzLyu8ISTMJVwKjez429Th6Miv+CfEM5q7quuLcq/1XlxLmzuniptmEW2osBw==",
+      "size": 8882275,
       "tagline": "Your AI that builds, remembers and keeps you on track.",
       "accent": "#a3e635",
       "background": "#0b120c",
       "mark": "pitvane-agent-mark.svg",
       "changelog": [
         {
-          "version": "1.36.0",
+          "version": "1.37.0",
+          "date": "2027-01-02",
+          "title": "Every theme has its own icons, buttons and logo",
+          "notes": [
+            "New: all 17 themes give every button, icon and logo their own look, in the window, the Quick bar, the pop-up and the phone",
+            "New: Workspace is a dropdown like Insights, with its own icons"
+          ]
+        },
+        {
+          "version": "1.37.0",
           "date": "2027-01-01",
           "title": "Sturdier all round, and it finds what broke",
           "notes": [
@@ -228,17 +237,6 @@
           "title": "Notepad in the preview no longer crashes",
           "notes": [
             "Windows 11 Notepad and other Store apps opened in the live preview are laid over the pane instead of put inside the Pitvane window, so right-clicking in them no longer brings up \"Notepad.exe - System Error: Unknown Hard Error\" and closing the tab closes them normally"
-          ]
-        },
-        {
-          "version": "1.29.8",
-          "date": "2026-12-19",
-          "title": "Modules can do much more",
-          "notes": [
-            "Modules can paint a backdrop behind the whole app, add buttons to the live preview and read its frame rate, run, screenshot and listen to the page or a desktop program in it",
-            "Modules can run commands on your PC once you switch on Allow host for them, with live output and an activity log in Modules",
-            "Modules can list voices and speak, open as a small popup, carry their own skill and tool server, and show what they did in the last 10 minutes",
-            "A module the agent makes or edits appears in the open window within about 2 seconds, no reload; Ctrl+Shift+M turns every module off at once"
           ]
         }
       ]
